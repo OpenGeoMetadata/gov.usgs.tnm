@@ -81,6 +81,18 @@ class Harvester
     @http = http
   end
 
+  # Each dataset's FGDC as its collection record links it now, by its slug, which a dataset keeps when ScienceBase
+  # can't be read. The index map records link the same file, so the collection records are enough.
+  # @return [Hash{String => String}]
+  def published_fgdc
+    Datasets::ALL.to_h do |dataset|
+      path = collection_path(dataset)
+      record = File.exist?(path) ? JSON.parse(File.read(path, mode: 'r:bom|utf-8')) : {}
+      references = JSON.parse(record.fetch('dct_references_s', '{}'))
+      [dataset.slug, references['http://www.opengis.net/cat/csw/csdgm']]
+    end.compact
+  end
+
   # @return [Hash] counts of what the run did
   def run
     catalog, bucket, fgdc = sources
@@ -115,7 +127,7 @@ class Harvester
     http = @http || HttpClient.new(interval: INTERVALS)
     catalog = Catalog.fetch(http: http, log: log)
     bucket = Bucket.fetch(catalog.urls, downloads: catalog.download_urls, http: http, log: log)
-    fgdc = CollectionFgdc.fetch(http: http, log: log)
+    fgdc = CollectionFgdc.fetch(http: http, log: log, published: published_fgdc)
     catalog.save(snapshot_dir)
     bucket.save(snapshot_dir)
     fgdc.save(snapshot_dir)
