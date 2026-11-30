@@ -154,6 +154,19 @@ class HarvesterTest < Minitest::Test
     refute JSON.parse(record_at('smallscale', 'usgs-tnm-smallscale')['dct_references_s']).key?('http://www.opengis.net/cat/csw/csdgm')
   end
 
+  # What a dataset keeps when ScienceBase can't be read
+  def test_reads_each_datasets_fgdc_from_its_collection_record
+    harvest(snapshot)
+
+    published = Harvester.new(metadata_dir: @metadata_dir).published_fgdc
+
+    assert_equal FGDC.to_h.reject { |slug, _url| slug == 'smallscale' }, published
+  end
+
+  def test_reads_no_fgdc_before_there_are_collection_records
+    assert_empty Harvester.new(metadata_dir: @metadata_dir).published_fgdc
+  end
+
   def test_an_index_map_whose_model_publishes_no_fgdc_links_none
     harvest(snapshot(PRODUCTS, OBJECTS, REMOTE, FGDC.reject { |slug, _url| slug == 'dem2' }))
     refs = JSON.parse(record_at('dem2', 'usgs-tnm-index-dem2')['dct_references_s'])
