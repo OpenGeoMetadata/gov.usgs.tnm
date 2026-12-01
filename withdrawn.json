@@ -9,10 +9,14 @@
       "note": "The National Map still lists this package, but none of its files are on its download server."
     },
     {
-      "id": "usgs-tnm-s1m-n2380e1840",
-      "date": "2026-11-24",
-      "reason": "quality",
-      "note": "The National Map still lists this package, but none of its files are on its download server."
+      "id": "usgs-tnm-s1m-n1440e1320",
+      "date": "2026-12-01",
+      "reason": "upstream-removed"
+    },
+    {
+      "id": "usgs-tnm-s1m-n1440e1330",
+      "date": "2026-12-01",
+      "reason": "upstream-removed"
     }
   ]
 }
