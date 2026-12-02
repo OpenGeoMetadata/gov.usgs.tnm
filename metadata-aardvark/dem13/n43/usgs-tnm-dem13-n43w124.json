@@ -10,7 +10,7 @@
   "dct_publisher_sm": [
     "Geological Survey (U.S.)"
   ],
-  "dct_issued_s": "2026-08-18",
+  "dct_issued_s": "2026-11-09",
   "dct_temporal_sm": [
     "2026"
   ],
@@ -22,7 +22,7 @@
   ],
   "schema_provider_s": "U.S. Geological Survey",
   "dct_identifier_sm": [
-    "https://www.sciencebase.gov/catalog/item/6a8510801ba49b05126c071e"
+    "https://www.sciencebase.gov/catalog/item/6b0f8c151ba49bc2b375db94"
   ],
   "gbl_resourceClass_sm": [
     "Datasets"
@@ -53,7 +53,7 @@
     "https://creativecommons.org/publicdomain/mark/1.0/"
   ],
   "dct_accessRights_s": "Public",
-  "gbl_mdModified_dt": "2026-08-19T02:10:10Z",
+  "gbl_mdModified_dt": "2026-12-02T03:10:27Z",
   "gbl_mdVersion_s": "Aardvark",
-  "dct_references_s": "{\"https://github.com/cogeotiff/cog-spec\":\"https://prd-tnm.s3.amazonaws.com/StagedProducts/Elevation/13/TIFF/current/n43w124/USGS_13_n43w124.tif\",\"http://schema.org/downloadUrl\":[{\"url\":\"https://prd-tnm.s3.amazonaws.com/StagedProducts/Elevation/13/TIFF/current/n43w124/USGS_13_n43w124.tif\",\"label\":\"GeoTIFF (487.9 MB)\"}],\"http://www.opengis.net/cat/csw/csdgm\":\"https://prd-tnm.s3.amazonaws.com/StagedProducts/Elevation/13/TIFF/current/n43w124/USGS_13_n43w124.xml\",\"http://schema.org/url\":\"https://www.sciencebase.gov/catalog/item/6a8510801ba49b05126c071e\",\"http://schema.org/thumbnailUrl\":\"https://prd-tnm.s3.amazonaws.com/StagedProducts/Elevation/13/TIFF/current/n43w124/USGS_13_n43w124.jpg\"}"
+  "dct_references_s": "{\"https://github.com/cogeotiff/cog-spec\":\"https://prd-tnm.s3.amazonaws.com/StagedProducts/Elevation/13/TIFF/current/n43w124/USGS_13_n43w124.tif\",\"http://schema.org/downloadUrl\":[{\"url\":\"https://prd-tnm.s3.amazonaws.com/StagedProducts/Elevation/13/TIFF/current/n43w124/USGS_13_n43w124.tif\",\"label\":\"GeoTIFF (487.7 MB)\"}],\"http://www.opengis.net/cat/csw/csdgm\":\"https://prd-tnm.s3.amazonaws.com/StagedProducts/Elevation/13/TIFF/current/n43w124/USGS_13_n43w124.xml\",\"http://schema.org/url\":\"https://www.sciencebase.gov/catalog/item/6b0f8c151ba49bc2b375db94\",\"http://schema.org/thumbnailUrl\":\"https://prd-tnm.s3.amazonaws.com/StagedProducts/Elevation/13/TIFF/current/n43w124/USGS_13_n43w124.jpg\"}"
 }
