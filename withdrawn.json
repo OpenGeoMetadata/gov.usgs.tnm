@@ -9,14 +9,114 @@
       "note": "The National Map still lists this package, but none of its files are on its download server."
     },
     {
-      "id": "usgs-tnm-s1m-n1440e1320",
-      "date": "2026-12-01",
+      "id": "usgs-tnm-s1m-n1330e0820",
+      "date": "2026-12-04",
       "reason": "upstream-removed"
     },
     {
-      "id": "usgs-tnm-s1m-n1440e1330",
-      "date": "2026-12-01",
+      "id": "usgs-tnm-s1m-n1330e0830",
+      "date": "2026-12-04",
       "reason": "upstream-removed"
+    },
+    {
+      "id": "usgs-tnm-s1m-n1340e0820",
+      "date": "2026-12-04",
+      "reason": "upstream-removed"
+    },
+    {
+      "id": "usgs-tnm-s1m-n1340e0830",
+      "date": "2026-12-04",
+      "reason": "upstream-removed"
+    },
+    {
+      "id": "usgs-tnm-s1m-n1340e0840",
+      "date": "2026-12-04",
+      "reason": "upstream-removed"
+    },
+    {
+      "id": "usgs-tnm-s1m-n1350e0820",
+      "date": "2026-12-04",
+      "reason": "upstream-removed"
+    },
+    {
+      "id": "usgs-tnm-s1m-n1350e0830",
+      "date": "2026-12-04",
+      "reason": "upstream-removed"
+    },
+    {
+      "id": "usgs-tnm-s1m-n1350e0840",
+      "date": "2026-12-04",
+      "reason": "upstream-removed"
+    },
+    {
+      "id": "usgs-tnm-s1m-n1360e0830",
+      "date": "2026-12-04",
+      "reason": "upstream-removed"
+    },
+    {
+      "id": "usgs-tnm-s1m-n1360e0840",
+      "date": "2026-12-04",
+      "reason": "upstream-removed"
+    },
+    {
+      "id": "usgs-tnm-s1m-n1360e1620",
+      "date": "2026-12-04",
+      "reason": "quality",
+      "note": "The National Map still lists this package, but none of its files are on its download server."
+    },
+    {
+      "id": "usgs-tnm-s1m-n1360e1630",
+      "date": "2026-12-04",
+      "reason": "quality",
+      "note": "The National Map still lists this package, but none of its files are on its download server."
+    },
+    {
+      "id": "usgs-tnm-s1m-n1370e0820",
+      "date": "2026-12-04",
+      "reason": "upstream-removed"
+    },
+    {
+      "id": "usgs-tnm-s1m-n1370e0830",
+      "date": "2026-12-04",
+      "reason": "upstream-removed"
+    },
+    {
+      "id": "usgs-tnm-s1m-n1370e0840",
+      "date": "2026-12-04",
+      "reason": "upstream-removed"
+    },
+    {
+      "id": "usgs-tnm-s1m-n1370e1620",
+      "date": "2026-12-04",
+      "reason": "quality",
+      "note": "The National Map still lists this package, but none of its files are on its download server."
+    },
+    {
+      "id": "usgs-tnm-s1m-n1370e1630",
+      "date": "2026-12-04",
+      "reason": "quality",
+      "note": "The National Map still lists this package, but none of its files are on its download server."
+    },
+    {
+      "id": "usgs-tnm-s1m-n1380e0820",
+      "date": "2026-12-04",
+      "reason": "upstream-removed"
+    },
+    {
+      "id": "usgs-tnm-s1m-n1380e0830",
+      "date": "2026-12-04",
+      "reason": "upstream-removed"
+    },
+    {
+      "id": "usgs-tnm-s1m-n1380e0840",
+      "date": "2026-12-04",
+      "reason": "upstream-removed"
+    },
+    {
+      "id": "usgs-tnm-s1m-n1380e1630",
+      "date": "2026-12-04",
+      "reason": "quality",
+      "note": "The National Map still lists this package, but none of its files are on its download server."
     }
   ]
 }
