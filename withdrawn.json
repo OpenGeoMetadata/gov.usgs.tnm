@@ -117,6 +117,23 @@
       "date": "2026-12-04",
       "reason": "quality",
       "note": "The National Map still lists this package, but none of its files are on its download server."
+    },
+    {
+      "id": "usgs-tnm-s1m-n1270e1210",
+      "date": "2026-12-08",
+      "reason": "quality",
+      "note": "The National Map still lists this package, but none of its files are on its download server."
+    },
+    {
+      "id": "usgs-tnm-s1m-n1280e1200",
+      "date": "2026-12-08",
+      "reason": "quality",
+      "note": "The National Map still lists this package, but none of its files are on its download server."
+    },
+    {
+      "id": "usgs-tnm-s1m-n1510e1360",
+      "date": "2026-12-08",
+      "reason": "upstream-removed"
     }
   ]
 }
