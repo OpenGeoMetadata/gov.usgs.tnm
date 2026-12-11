@@ -41,8 +41,8 @@
     "The National Map",
     "3D Elevation Program"
   ],
-  "locn_geometry": "ENVELOPE(-123.56469448, -66.78104242, 47.53405693, 25.89230754)",
-  "dcat_bbox": "ENVELOPE(-123.56469448, -66.78104242, 47.53405693, 25.89230754)",
+  "locn_geometry": "ENVELOPE(-123.56469448, -66.78104242, 49.06669367, 25.89230754)",
+  "dcat_bbox": "ENVELOPE(-123.56469448, -66.78104242, 49.06669367, 25.89230754)",
   "dct_rights_sm": [
     "USGS-authored or produced data and information are considered to be in the U.S. Public Domain."
   ],
@@ -50,7 +50,7 @@
     "https://creativecommons.org/publicdomain/mark/1.0/"
   ],
   "dct_accessRights_s": "Public",
-  "gbl_mdModified_dt": "2026-12-08T05:10:09Z",
+  "gbl_mdModified_dt": "2026-12-11T03:11:07Z",
   "gbl_mdVersion_s": "Aardvark",
   "dct_references_s": "{\"http://schema.org/url\":\"https://www.usgs.gov/3d-elevation-program/about-3dep-products-services\",\"http://www.opengis.net/cat/csw/csdgm\":\"https://www.sciencebase.gov/catalog/file/get/67af83c1d34e5020fb91f170?f=__disk__56%2F00%2Fe4%2F5600e47a75c6a517d1a3f25c04b227ca925b7df7\"}"
 }
