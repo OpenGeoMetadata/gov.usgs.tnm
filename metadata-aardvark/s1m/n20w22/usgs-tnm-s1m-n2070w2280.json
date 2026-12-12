@@ -10,7 +10,7 @@
   "dct_publisher_sm": [
     "Geological Survey (U.S.)"
   ],
-  "dct_issued_s": "2026-12-03",
+  "dct_issued_s": "2026-12-10",
   "dct_temporal_sm": [
     "2026"
   ],
@@ -22,7 +22,7 @@
   ],
   "schema_provider_s": "U.S. Geological Survey",
   "dct_identifier_sm": [
-    "https://www.sciencebase.gov/catalog/item/6b122f3e1ba49ba78dd4aa83"
+    "https://www.sciencebase.gov/catalog/item/6b1cbb0f1ba49b3621251f85"
   ],
   "gbl_resourceClass_sm": [
     "Datasets"
@@ -53,7 +53,7 @@
     "https://creativecommons.org/publicdomain/mark/1.0/"
   ],
   "dct_accessRights_s": "Public",
-  "gbl_mdModified_dt": "2026-12-04T03:11:53Z",
+  "gbl_mdModified_dt": "2026-12-12T03:12:15Z",
   "gbl_mdVersion_s": "Aardvark",
-  "dct_references_s": "{\"https://github.com/cogeotiff/cog-spec\":\"https://prd-tnm.s3.amazonaws.com/StagedProducts/Elevation/S1M/n20w22/n2070w2280/S1M_n2070w2280_20261203.tif\",\"http://schema.org/downloadUrl\":[{\"url\":\"https://prd-tnm.s3.amazonaws.com/StagedProducts/Elevation/S1M/n20w22/n2070w2280/S1M_n2070w2280_20261203.tif\",\"label\":\"GeoTIFF (372.4 MB)\"}],\"http://www.opengis.net/cat/csw/csdgm\":\"https://prd-tnm.s3.amazonaws.com/StagedProducts/Elevation/S1M/n20w22/n2070w2280/S1M_n2070w2280_20261203.xml\",\"http://schema.org/url\":\"https://www.sciencebase.gov/catalog/item/6b122f3e1ba49ba78dd4aa83\",\"http://schema.org/thumbnailUrl\":\"https://prd-tnm.s3.amazonaws.com/StagedProducts/Elevation/S1M/n20w22/n2070w2280/S1M_n2070w2280_20261203.jpg\"}"
+  "dct_references_s": "{\"https://github.com/cogeotiff/cog-spec\":\"https://prd-tnm.s3.amazonaws.com/StagedProducts/Elevation/S1M/n20w22/n2070w2280/S1M_n2070w2280_20261210.tif\",\"http://schema.org/downloadUrl\":[{\"url\":\"https://prd-tnm.s3.amazonaws.com/StagedProducts/Elevation/S1M/n20w22/n2070w2280/S1M_n2070w2280_20261210.tif\",\"label\":\"GeoTIFF (372.4 MB)\"}],\"http://www.opengis.net/cat/csw/csdgm\":\"https://prd-tnm.s3.amazonaws.com/StagedProducts/Elevation/S1M/n20w22/n2070w2280/S1M_n2070w2280_20261210.xml\",\"http://schema.org/url\":\"https://www.sciencebase.gov/catalog/item/6b1cbb0f1ba49b3621251f85\",\"http://schema.org/thumbnailUrl\":\"https://prd-tnm.s3.amazonaws.com/StagedProducts/Elevation/S1M/n20w22/n2070w2280/S1M_n2070w2280_20261210.jpg\"}"
 }
