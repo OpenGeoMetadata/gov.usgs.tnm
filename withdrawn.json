@@ -12,6 +12,71 @@
       "id": "usgs-tnm-dem13-n50w114",
       "date": "2026-12-12",
       "reason": "upstream-removed"
+    },
+    {
+      "id": "usgs-tnm-s1m-n2830w1020",
+      "date": "2026-12-17",
+      "reason": "upstream-removed"
+    },
+    {
+      "id": "usgs-tnm-s1m-n2830w1030",
+      "date": "2026-12-17",
+      "reason": "upstream-removed"
+    },
+    {
+      "id": "usgs-tnm-s1m-n2840w1020",
+      "date": "2026-12-17",
+      "reason": "upstream-removed"
+    },
+    {
+      "id": "usgs-tnm-s1m-n2840w1030",
+      "date": "2026-12-17",
+      "reason": "upstream-removed"
+    },
+    {
+      "id": "usgs-tnm-s1m-n2840w1040",
+      "date": "2026-12-17",
+      "reason": "upstream-removed"
+    },
+    {
+      "id": "usgs-tnm-s1m-n2850w1030",
+      "date": "2026-12-17",
+      "reason": "upstream-removed"
+    },
+    {
+      "id": "usgs-tnm-s1m-n2850w1040",
+      "date": "2026-12-17",
+      "reason": "upstream-removed"
+    },
+    {
+      "id": "usgs-tnm-s1m-n2860w1020",
+      "date": "2026-12-17",
+      "reason": "upstream-removed"
+    },
+    {
+      "id": "usgs-tnm-s1m-n2860w1030",
+      "date": "2026-12-17",
+      "reason": "upstream-removed"
+    },
+    {
+      "id": "usgs-tnm-s1m-n2860w1040",
+      "date": "2026-12-17",
+      "reason": "upstream-removed"
+    },
+    {
+      "id": "usgs-tnm-s1m-n2870w1010",
+      "date": "2026-12-17",
+      "reason": "upstream-removed"
+    },
+    {
+      "id": "usgs-tnm-s1m-n2870w1020",
+      "date": "2026-12-17",
+      "reason": "upstream-removed"
+    },
+    {
+      "id": "usgs-tnm-s1m-n2870w1030",
+      "date": "2026-12-17",
+      "reason": "upstream-removed"
     }
   ]
 }
