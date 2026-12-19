@@ -3,12 +3,6 @@
   "ogm_version": "1.0",
   "withdrawn": [
     {
-      "id": "usgs-tnm-s1m-n1270e1210",
-      "date": "2026-12-08",
-      "reason": "quality",
-      "note": "The National Map still lists this package, but none of its files are on its download server."
-    },
-    {
       "id": "usgs-tnm-dem13-n50w114",
       "date": "2026-12-12",
       "reason": "upstream-removed"
