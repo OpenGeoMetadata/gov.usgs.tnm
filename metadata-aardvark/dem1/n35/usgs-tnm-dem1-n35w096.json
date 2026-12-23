@@ -10,19 +10,19 @@
   "dct_publisher_sm": [
     "Geological Survey (U.S.)"
   ],
-  "dct_issued_s": "2025-01-04",
+  "dct_issued_s": "2026-12-22",
   "dct_temporal_sm": [
-    "2025"
+    "2026"
   ],
   "gbl_indexYear_im": [
-    2025
+    2026
   ],
   "dct_language_sm": [
     "eng"
   ],
   "schema_provider_s": "U.S. Geological Survey",
   "dct_identifier_sm": [
-    "https://www.sciencebase.gov/catalog/item/677decc1d34e009b43365a7c"
+    "https://www.sciencebase.gov/catalog/item/6b2b3b931ba49b0ea2232d6d"
   ],
   "gbl_resourceClass_sm": [
     "Datasets"
@@ -53,7 +53,7 @@
     "https://creativecommons.org/publicdomain/mark/1.0/"
   ],
   "dct_accessRights_s": "Public",
-  "gbl_mdModified_dt": "2025-01-08T03:31:29Z",
+  "gbl_mdModified_dt": "2026-12-23T03:10:12Z",
   "gbl_mdVersion_s": "Aardvark",
-  "dct_references_s": "{\"https://github.com/cogeotiff/cog-spec\":\"https://prd-tnm.s3.amazonaws.com/StagedProducts/Elevation/1/TIFF/current/n35w096/USGS_1_n35w096.tif\",\"http://schema.org/downloadUrl\":[{\"url\":\"https://prd-tnm.s3.amazonaws.com/StagedProducts/Elevation/1/TIFF/current/n35w096/USGS_1_n35w096.tif\",\"label\":\"GeoTIFF (56.6 MB)\"}],\"http://www.opengis.net/cat/csw/csdgm\":\"https://prd-tnm.s3.amazonaws.com/StagedProducts/Elevation/1/TIFF/current/n35w096/USGS_1_n35w096.xml\",\"http://schema.org/url\":\"https://www.sciencebase.gov/catalog/item/677decc1d34e009b43365a7c\",\"http://schema.org/thumbnailUrl\":\"https://prd-tnm.s3.amazonaws.com/StagedProducts/Elevation/1/TIFF/current/n35w096/USGS_1_n35w096.jpg\"}"
+  "dct_references_s": "{\"https://github.com/cogeotiff/cog-spec\":\"https://prd-tnm.s3.amazonaws.com/StagedProducts/Elevation/1/TIFF/current/n35w096/USGS_1_n35w096.tif\",\"http://schema.org/downloadUrl\":[{\"url\":\"https://prd-tnm.s3.amazonaws.com/StagedProducts/Elevation/1/TIFF/current/n35w096/USGS_1_n35w096.tif\",\"label\":\"GeoTIFF (56.6 MB)\"}],\"http://www.opengis.net/cat/csw/csdgm\":\"https://prd-tnm.s3.amazonaws.com/StagedProducts/Elevation/1/TIFF/current/n35w096/USGS_1_n35w096.xml\",\"http://schema.org/url\":\"https://www.sciencebase.gov/catalog/item/6b2b3b931ba49b0ea2232d6d\",\"http://schema.org/thumbnailUrl\":\"https://prd-tnm.s3.amazonaws.com/StagedProducts/Elevation/1/TIFF/current/n35w096/USGS_1_n35w096.jpg\"}"
 }
